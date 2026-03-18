@@ -24,7 +24,7 @@ export default function Contact() {
 
           {/* WHATSAPP */}
           <Link
-            href="https://wa.me/573000000000" // cambia por tu número
+            href="https://wa.me/573126127202" // cambia por tu número
             target="_blank"
             className="bg-[#0B1F2A] text-white px-8 py-4 rounded-full text-sm hover:opacity-90 transition"
           >
@@ -33,7 +33,7 @@ export default function Contact() {
 
           {/* EMAIL */}
           <Link
-            href="mailto:tuemail@gmail.com"
+            href="mailto:baironalfonsosandovalnino@gmail.com"
             className="border border-[#0B1F2A] text-[#0B1F2A] px-8 py-4 rounded-full text-sm 
                        hover:bg-[#0B1F2A] hover:text-white transition-all duration-300"
           >

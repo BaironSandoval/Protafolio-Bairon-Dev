@@ -7,21 +7,21 @@ const projects = [
     description:
       "Desarrollo de sitio corporativo con catálogo de productos, enfocado en mostrar de forma clara la oferta de la empresa. Optimicé la navegación y estructura para facilitar la exploración y mejorar la experiencia del usuario.",
     image: "/projects/apliquelandia.jpg",
-    link: "#",
+    link: "https://apliquelandia-v2.vercel.app/",
   },
   {
     title: "Sitio web de agencia + Integración con Calendly",
     description:
       "Diseño y desarrollo de sitio web para agencia con enfoque en captación de clientes. Integré Calendly para agendamiento automático de diagnósticos, reduciendo fricción en el proceso de contacto.",
     image: "/projects/agencia.jpg",
-    link: "#",
+    link: "https://www.bedigitallight.com/",
   },
   {
     title: "Landing de servicios técnicos - Intelcenter Tecnología",
     description:
       "Diseño y desarrollo de landing enfocada en la presentación de servicios técnicos. Estructuré el contenido para generar confianza y facilitar el contacto rápido, priorizando claridad y conversión.",
     image: "/projects/intelcenter.jpg",
-    link: "#",
+    link: "https://servicetechnician.vercel.app/",
   },
 ]
 

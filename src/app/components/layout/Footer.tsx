@@ -39,12 +39,12 @@ export default function Footer() {
                 href="mailto:tuemail@gmail.com"
                 className="hover:text-white transition"
               >
-                tuemail@gmail.com
+                baironalfonsosandovalnino@gmail.com
               </a>
             </li>
             <li>
               <a
-                href="https://wa.me/573000000000"
+                href="https://wa.me/573126127202"
                 target="_blank"
                 className="hover:text-white transition"
               >
